@@ -58,7 +58,12 @@ Now logout and login back in as \<user>. You can change the default password fro
 
 If you wish you can disable the root user account again but first double check newname still has 'sudo' privileges. Check the following update command works:
 
-    sudo apt-get update
+    sudo apt update
+
+and update already the distribution to the most recent package versions:
+
+    sudo apt upgrade
+    sudo apt autoremove
     
 If it works then you can disable the root account by locking the password:
 
@@ -70,7 +75,7 @@ And thats it!
 
 To enable a better timing accuracy we install the pigpio library for the gpio access of the rangesensor.py script.
 
-    sudo apt-get install pigpio
+    sudo apt install pigpio
 
 it seems that the default parameter of the pigpiod daemon to only enable local access to the daemon "-l" is buggy thus we change the service definition file "/lib/systemd/system/pigpiod.service" as follows
 
