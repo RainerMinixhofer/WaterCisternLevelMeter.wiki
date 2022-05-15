@@ -81,6 +81,10 @@ it seems that the default parameter of the pigpiod daemon to only enable local a
 
     -ExecStart=/usr/bin/pigpiod -l
     +ExecStart=/usr/bin/pigpiod -n 127.0.0.1
+
+and then restart the service
+
+    sudo systemctl restart pigpiod
     
 # Installation of WiringPi-Python Bindings
 
