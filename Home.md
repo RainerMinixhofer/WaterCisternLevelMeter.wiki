@@ -92,6 +92,13 @@ As alternative high accuracy timing GPIO Library we install the WiringPi Python 
 
     sudo -H pip3 install wiringpi
 
+# Installation of VL53L1X ToF Python Bindings
+
+    sudo pip install smbus2
+    sudo pip install vl53l1x
+
+Examples for scripts using the python bindings can be found on the [GitHub Repository of the VL53L1x Python bindings](https://github.com/pimoroni/vl53l1x-python)
+
 # Installation of Samba Share
 
 We follow the description under [Link](https://www.elektronik-kompendium.de/sites/raspberry-pi/2007071.htm)
