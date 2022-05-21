@@ -92,7 +92,7 @@ As alternative high accuracy timing GPIO Library we install the WiringPi Python 
 
     sudo -H pip3 install wiringpi
 
-# Installation of VL53L1X ToF Python Bindings
+# Installation of VL53L1X ToF Sensor Python Bindings
 
     sudo pip install smbus2
     sudo pip install vl53l1x
